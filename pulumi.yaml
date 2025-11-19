@@ -1,0 +1,3 @@
+name: pulumi-demo-class
+runtime: nodejs
+description: Exercice Pulumi
